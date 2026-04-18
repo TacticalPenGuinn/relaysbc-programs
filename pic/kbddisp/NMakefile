@@ -3,7 +3,7 @@
 # Date: Sun Aug 04 19:51:11 2013
 
 AS = MPASMWIN.exe
-CC = 
+CC = mplink.exe
 LD = mplink.exe
 AR = mplib.exe
 RM = del

@@ -1,0 +1,140 @@
+MPLINK 4.49, Linker
+Linker Map File - Created Mon Sep 01 18:35:42 2025
+
+                                 Section Info
+                  Section       Type    Address   Location Size(Bytes)
+                ---------  ---------  ---------  ---------  ---------
+                   .org_0       code   0x000000    program   0x000002
+                   .cinit    romdata   0x000001    program   0x000004
+                   .org_1       code   0x000004    program   0x000428
+                   .org_2       code   0x000700    program   0x0000e4
+      .config_2007_MAIN.O       code   0x002007    program   0x000002
+
+
+
+                              Program Memory Usage 
+                               Start         End      
+                           ---------   ---------      
+                            0x000000    0x000002      
+                            0x000004    0x000217      
+                            0x000700    0x000771      
+                            0x002007    0x002007      
+            650 out of 2055 program addresses used, program memory utilization is 31%
+
+
+
+                              Symbols - Sorted by Name
+                     Name    Address   Location    Storage File                     
+                ---------  ---------  ---------  --------- ---------                
+              _212?skipit   0x000166    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+              _221?skipit   0x000173    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+              _230?skipit   0x000180    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                _293?over   0x0001ef    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\uart.inc
+                    bloop   0x00008e    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                   bumpup   0x000191    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                cursor_ok   0x000197    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+              cursor_over   0x0001a3    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+             cursor_over1   0x0001b5    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                      dly   0x0001ca    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                    entry   0x00011e    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                     font   0x000700    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                    inner   0x0001ce    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+              irq_uart_ne   0x000200    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\uart.inc
+              irq_uart_rx   0x000212    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\uart.inc
+          irq_uart_rx_nok   0x00020a    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\uart.inc
+           irq_uart_rx_ok   0x00020b    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\uart.inc
+                  irqdone   0x000013    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                  irqloop   0x00000d    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                    key_1   0x000149    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+               key_1_skip   0x000154    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                    key_2   0x000155    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                    key_3   0x00015c    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                    key_4   0x000169    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                    key_5   0x000176    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                    key_6   0x000185    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                    key_7   0x000198    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                    key_8   0x0001aa    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                 key_type   0x00018b    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                 keyevent   0x000120    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                keyevent1   0x000129    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                keyevent2   0x000143    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                   keytab   0x000741    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                 mainloop   0x00006f    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                   memclr   0x0001c5    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                   nomore   0x0000ed    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                   noscan   0x0000fe    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                    outer   0x0001cc    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                   rstvec   0x000000    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                      run   0x00001c    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                    short   0x0001d5    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                     skip   0x000113    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                  try_pos   0x0001bc    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                  trybit1   0x0000c6    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                  trybit2   0x0000d3    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                  trybit3   0x0000e0    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                uart_init   0x0001d9    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\uart.inc
+                  uart_ne   0x0001f4    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\uart.inc
+                  uart_rx   0x00020c    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\uart.inc
+              uart_rx_nok   0x0001fe    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\uart.inc
+               uart_rx_ok   0x0001ff    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\uart.inc
+                  uart_tx   0x0001e8    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\uart.inc
+
+
+
+                              Symbols - Sorted by Address
+                     Name    Address   Location    Storage File                     
+                ---------  ---------  ---------  --------- ---------                
+                   rstvec   0x000000    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                  irqloop   0x00000d    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                  irqdone   0x000013    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                      run   0x00001c    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                 mainloop   0x00006f    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                    bloop   0x00008e    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                  trybit1   0x0000c6    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                  trybit2   0x0000d3    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                  trybit3   0x0000e0    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                   nomore   0x0000ed    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                   noscan   0x0000fe    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                     skip   0x000113    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                    entry   0x00011e    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                 keyevent   0x000120    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                keyevent1   0x000129    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                keyevent2   0x000143    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                    key_1   0x000149    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+               key_1_skip   0x000154    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                    key_2   0x000155    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                    key_3   0x00015c    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+              _212?skipit   0x000166    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                    key_4   0x000169    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+              _221?skipit   0x000173    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                    key_5   0x000176    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+              _230?skipit   0x000180    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                    key_6   0x000185    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                 key_type   0x00018b    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                   bumpup   0x000191    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                cursor_ok   0x000197    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                    key_7   0x000198    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+              cursor_over   0x0001a3    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                    key_8   0x0001aa    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+             cursor_over1   0x0001b5    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                  try_pos   0x0001bc    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                   memclr   0x0001c5    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                      dly   0x0001ca    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                    outer   0x0001cc    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                    inner   0x0001ce    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                    short   0x0001d5    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                uart_init   0x0001d9    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\uart.inc
+                  uart_tx   0x0001e8    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\uart.inc
+                _293?over   0x0001ef    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\uart.inc
+                  uart_ne   0x0001f4    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\uart.inc
+              uart_rx_nok   0x0001fe    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\uart.inc
+               uart_rx_ok   0x0001ff    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\uart.inc
+              irq_uart_ne   0x000200    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\uart.inc
+          irq_uart_rx_nok   0x00020a    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\uart.inc
+           irq_uart_rx_ok   0x00020b    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\uart.inc
+                  uart_rx   0x00020c    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\uart.inc
+              irq_uart_rx   0x000212    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\uart.inc
+                     font   0x000700    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+                   keytab   0x000741    program     static C:\Users\zachz\Workspace\new\relaysbc-programs\pic\kbddisp\main.asm
+
+

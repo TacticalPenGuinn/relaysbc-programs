@@ -624,12 +624,12 @@ cmp	macro	dest, src
 ; *dest = *dest & *src, Z
 ; OK farok
 and	macro	dest, src
-		if	((src) & ~0x7F) != 0
+		$if	((src) & ~0x7F) != 0
 
 			banksel	src
 			movf	src, 0
 
-			if	((dest) & ~0x7F) != 0
+			$if	((dest) & ~0x7F) != 0
 
 				if	((dest) & ~0x7F) != ((src) & ~0x7F)
 					banksel	dest
@@ -643,14 +643,14 @@ and	macro	dest, src
 				banksel	0
 				andwf	dest, 1
 
-			endif
+			$endif
 
 
 		else
 
 			movf	src, 0
 
-			if	((dest) & ~0x7F) != 0
+			$if	((dest) & ~0x7F) != 0
 				banksel	dest
 				andwf	dest, 1
 				banksel	0
@@ -659,9 +659,9 @@ and	macro	dest, src
 
 				andwf	dest, 1
 
-			endif
+			$endif
 
-		endif
+		$endif
 	endm
 
 ; *dest = *dest | *src, Z

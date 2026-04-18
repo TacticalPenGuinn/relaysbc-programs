@@ -1,19 +1,44 @@
-# MPLAB IDE generated this makefile for use with GNU make.
-# Project: kbddisp.mcp
-# Date: Sun Aug 04 19:51:11 2013
+# Makefile for XC8 assembler
+# Project: kbddisp
+# Target: PIC16F720
+# Date: Sun Sep 07 2025
 
-AS = MPASMWIN.exe
-CC = 
-LD = mplink.exe
-AR = mplib.exe
-RM = rm
+# Tools
+AS = pic-as
+CC = xc8-cc
+RM = rm -f
 
-kbddisp.cof : main.o
-	$(CC) /p16F720 "main.o" /u_DEBUG /z__MPLAB_BUILD=1 /z__MPLAB_DEBUG=1 /m"kbddisp.map" /w /o"kbddisp.cof"
+# Output directory
+BUILD_DIR = build/kbddisp
 
-main.o : main.asm ../../../../../../../../Program\ Files\ (x86)/Microchip/MPASM\ Suite/p16f720.inc macros.inc uart.inc
-	$(AS) /q /p16F720 "main.asm" /l"main.lst" /e"main.err" /o"main.o" /d__DEBUG=1
+# Source and include files
+SOURCES = main.s
+OBJECTS = $(BUILD_DIR)/main.o
+INCLUDES = uart.inc macros.inc
 
-clean : 
-	$(CC) "main.o" "main.err" "main.lst" "kbddisp.cof" "kbddisp.hex" "kbddisp.map"
+# Output files
+TARGET = $(BUILD_DIR)/kbddisp.hex
 
+# Assembler flags
+ASFLAGS = -xassembler-with-cpp -mcpu=16F720 -mdfp=/opt/microchip/xc8/v$(XC8_VERSION)/dfp/Microchip/PIC16Fxxx_DFP/$(DFP_VERSION)/xc8 -I/opt/microchip/xc8/v3.10/pic/include
+
+# Linker flags
+LDFLAGS = -mcpu=16F720 -mdfp=/opt/microchip/xc8/v$(XC8_VERSION)/dfp/Microchip/PIC16Fxxx_DFP/$(DFP_VERSION)/xc8
+
+# Default target
+all: $(TARGET)
+
+# Assemble
+$(BUILD_DIR)/main.o: $(SOURCES)
+	@mkdir -p $(BUILD_DIR)
+	$(AS) $(ASFLAGS) -c -o$(BUILD_DIR)/main.o main.s
+
+# Link
+$(TARGET): $(OBJECTS)
+	$(CC) $(LDFLAGS) -o$(TARGET) $(OBJECTS)
+
+# Clean build artifacts
+clean:
+	$(RM) $(BUILD_DIR)/*.hex $(BUILD_DIR)/*.elf $(BUILD_DIR)/*.map $(BUILD_DIR)/*.cmf $(BUILD_DIR)/*.o
+
+.PHONY: all clean
