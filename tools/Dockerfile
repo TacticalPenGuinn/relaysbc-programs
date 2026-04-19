@@ -14,7 +14,6 @@ WORKDIR /app
 
 # Copy project files (Makefile and source files)
 COPY *.c .
-COPY *.d .
 COPY *.h .
 COPY Makefile .
 
