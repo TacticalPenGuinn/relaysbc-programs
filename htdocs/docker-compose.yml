@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  relay-trainer-htdocs:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - ../build:/app/build
