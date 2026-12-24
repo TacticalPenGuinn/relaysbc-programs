@@ -13,52 +13,30 @@ make all
 ```
 
 This writes the assembled HTML and the GIF/JPEG files those pages reference
-into `build/`. Open `build/index.html` in a browser, or serve that directory.
+into `build/`. Open `build/index.html` in a browser.
 
 `make clean` removes `build/`.
 
 ## Docker
 
-The image is a multi-stage Alpine build pinned to `alpine:3.25.1`. The
-`builder` stage runs `make all` and exits. The default `serve` stage copies
-that site into a static file server.
-
-Build and run from this directory.
-
-### Serve the docs
-
-```bash
-docker compose up --build docs
-```
-
-Then open http://127.0.0.1:8080/
-
-`docker compose up --build` also starts `docs`. Stop it with
-`docker compose down`.
-
-The server runs as a non-root user and listens on port 8080.
-
-### Build files onto the host
-
-The builder writes `build/` and exits. It does not start a web server.
+From this directory, build the site into `build/` and stop:
 
 ```bash
 mkdir -p build
-docker compose --profile build run --rm -u "$(id -u):$(id -g)" builder
+docker compose up --build
 ```
+
+The container runs `make all` and exits. There is no web server. Open
+`build/index.html` in a browser.
 
 The same result with the Docker CLI:
 
 ```bash
-docker build --target builder -t relaysbc-htdocs-builder .
+mkdir -p build
+docker build -t relaysbc-htdocs-builder .
 docker run --rm -u "$(id -u):$(id -g)" -v "$(pwd)/build:/src/build" relaysbc-htdocs-builder
 ```
 
-Pass `-u` so the files in `build/` are owned by your user.
-
-To serve a previously built tree without Compose:
-
-```bash
-docker build -t relaysbc-htdocs .
-docker run --rm -p 8080:8080 relaysbc-htdocs
-```
+The image is Alpine 3.25.1 and runs `make all` as a non-root user. Compose
+writes `build/` as uid 1000. If that is not your user, pass `-u` as in the
+Docker CLI example so the files in `build/` are owned by you.
